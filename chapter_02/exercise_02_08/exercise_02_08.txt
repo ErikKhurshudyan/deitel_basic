@@ -1,0 +1,11 @@
+Exercise 2.8
+
+Comments are used to document a program and improve its readability.
+
+The object used to print information on the screen is std::cout.
+
+A C++ statement that makes a decision is if statement.
+
+Most calculations are normally performed by assignmet statements.
+
+The std::cin object inputs values from the keyboard.

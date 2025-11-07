@@ -1,0 +1,12 @@
+Sum    Random result Expected result Deviation precent        Reasonably
+2           	965           	1000           	3.5%          		no
+3           	1971           	2000           	1.45%          		no
+4           	3037           	3000           	1.23%          		no
+5           	3957           	4000           	1.07%          		yes
+6           	5057           	5000           	1.14%          		yes
+7           	6023           	6000           	0.38%          		yes
+8           	4992           	5000           	0.16%          		yes
+9           	4031           	4000           	0.77%          		yes
+10           	2931           	3000           	2.3%          		no
+11           	2043           	2000           	2.15%          		no
+12           	993           	1000           	0.7%          		yes

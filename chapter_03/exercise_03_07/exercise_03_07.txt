@@ -1,0 +1,12 @@
+Exercise 3.07
+
+result:
+
+The purpose of a data member is to store data within a class that represents the properties or state of an object of that class.
+
+
+
+
+
+
+

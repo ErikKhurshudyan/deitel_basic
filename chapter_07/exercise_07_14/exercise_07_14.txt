@@ -1,0 +1,35 @@
+Exercise 7.14
+
+a)  char str[5];
+    cin >> str; /// User types "hello"
+
+    The string "hello" contains 5 characters plus the null character '\0' at the end - a total of 6 bytes, while the array str[5] contains only 5.
+
+result:
+    char str[6];
+    std::cin >> str;
+
+b)  int a[3];
+    cout << a[1] << " " << a[2] << " " << a[3] << endl;
+
+    Array a[3] contains elements: a[0], a[1], a[2].
+    Accessing a[3] is not allowed, it is outside the array.
+
+result:
+    std::cout << a[0] << " " << a[1] << " " << a[2] << std::endl;
+    
+c)  double f[3] = { 1.1, 10.01, 100.001, 1000.0001 };
+    
+    f[3] is declared, but there are 4 values in the initializer - compile error.
+
+result: 
+    double f[4] = {1.1, 10.01, 100.001, 1000.0001};
+
+d)  double d[2][10];
+    d[1, 9] = 2.345;
+
+    d[1, 9] is equivalent to d[9], which is incorrect. d is a two-dimensional array, and d[9] extends beyond the first dimension.
+
+result:
+    d[1][9] = 2.345;
+

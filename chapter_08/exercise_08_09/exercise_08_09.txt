@@ -1,0 +1,57 @@
+Exercise 8.9
+
+
+a)
+    const int SIZE = 5;
+    unsigned int value[SIZE];
+    unsigned int* ptr = value;
+    int even = 2;
+    for (int i = 0; i < SIZE; ++i) {
+        *ptr++ = even;
+        even += 2;
+    }
+
+b) unsigned int* vPtr;
+
+c)
+    for (int i = 0; i < SIZE; ++i) {
+        std::cout << value[i] << " "; 
+    }
+    std::cout << std::endl;
+
+d) 
+    vPtr = value;
+    vPtr = &value[0];
+
+e) 
+    int* ptr = value;
+    for (int i = 0; i < SIZE; ++i) {
+        std::cout << *(ptr + i) << " ";
+    }
+    std::cout << std::endl;
+
+f)
+    for (int i = 0; i < SIZE; ++i) {
+        std::cout << *(value + i) << " ";
+    }
+    std::cout << std::endl;
+
+g) 
+
+    int* ptr = value;
+    for (int i = 0; i < SIZE; ++i) {
+        std::cout << ptr[i] << " ";
+    }
+    std::cout << std::endl;
+
+h)  std::cout << values[4] << std::endl;
+    std::cout << *(values + 4) << std::endl;
+    std::cout <<  vPtr[4] << endl;
+    std::cout << *(vPtr + 4) << endl;
+
+i)
+    This is address is value[3] and it keep 8
+
+j) 
+    This is address is value[0] and it keep 2
+    

@@ -1,0 +1,21 @@
+Exercise 8.10
+
+long value1 = 200000;
+long value2;
+
+1)
+    long* longPtr;
+2)
+    longPtr = &value1;
+3)
+    std::cout << *longPtr << std::endl;
+4)
+    value2 = *longPtr;
+5)
+    std::cout << value2 << std::endl;
+6)
+    std::cout << &value1 << std::endl;
+7)
+    std::cout << longPtr << std::endl;
+    yes
+

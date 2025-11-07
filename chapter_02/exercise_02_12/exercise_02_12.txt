@@ -1,0 +1,19 @@
+Exercise 2.12
+
+cout << x; ---- Prints: 2
+
+cout << x + x;---- Prints: 4
+
+cout << "x="; ---- Prints: x=
+
+cout << "x = " << x; ---- Prints: x = 2
+
+cout << x + y << " = " << y + x; ---- Prints: 5 = 5
+
+z = x + y; ---- Nothing prints 
+
+cin >> x >> y; ---- Nothing prints
+
+// cout << "x + y = " << x + y; ---- Nothing prints (this is a comment).
+
+cout << "\n"; ---- Prints a newline

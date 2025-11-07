@@ -1,0 +1,37 @@
+a) number is uninitialized. You're trying to print a pointer that was never assigned a valid address.
+
+int value = 42;
+int *number = &value;
+cout << *number << endl;
+
+b) Assigning a double* to a long* without a cast causes a type mismatch.
+
+integerPtr = reinterpret_cast<long*>(realPtr);
+
+c) x is a pointer, y is an int, but you're assigning int to a pointer.
+
+int *x, y;
+y = 5;
+x = &y;
+
+d) Modifying s, which is an array — this causes s++ to be invalid because s is not a pointer variable; it's an array name and not modifiable.
+
+char s[] = "this is a character array";
+char* ptr = s;
+for ( ; *ptr != '\0'; ptr++ )
+    cout << *ptr << ' ';
+e) You cannot dereference a void* directly — the compiler doesn't know the type.
+
+result = reinterpret_cast<short*>(genericPtr) + 7;
+
+f) Variable fix is undeclared, and xPtr suggests it should be a pointer, but it's declared as a double.
+
+double x = 19.34;
+double* xPtr = &x;
+cout << *xPtr << endl;
+
+g) s is an uninitialized pointer — printing it leads to undefined behavior.
+
+char *s = "Hello, world!";
+cout << s << endl;
+

@@ -1,0 +1,8 @@
+Exercise 1.8
+
+result:
+
+Fatal Error When such a mistake occurs, the program cannot continue its work, and the user should correct the problem until the program is reopened. and Nonfatal Error is a less serious error that does not lead to a program or system disruption.In case of an artificial error, the program stops working while a problem has not yet been solved, ensuring that data loss is avoided and prevents hidden problems.
+
+
+A fatal error might be preferable to a nonfatal error in certain situations because it immediately stops the program and forces the issue to be identified and fixed. In contrast, nonfatal errors can go unnoticed and lead to unexpected or incorrect results.

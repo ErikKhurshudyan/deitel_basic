@@ -1,0 +1,9 @@
+This program is designed to print a rectangle of @ symbols, y rows by x columns, where x and y are two integers entered by the user in the range from 1 to 20.
+The user enters two integers from 1 to 20.The program uses nested for loops to draw y lines print x @ characters on each line after each row  @  moves to a new line.
+
+Input two integers in the range 1-20  5 3
+
+@@@@@
+@@@@@
+@@@@@
+

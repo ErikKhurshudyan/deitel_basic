@@ -1,0 +1,9 @@
+Exercise 3.10
+
+result:
+
+A class can provide set (setter) and get (getter) functions for a data member to ensure controlled access and protection of the data.
+
+The set function allows modifying the value of the data member, but it may include checks to prevent assigning invalid or unauthorized values.
+
+The get function allows reading the value of the data member without making it directly accessible outside the class.

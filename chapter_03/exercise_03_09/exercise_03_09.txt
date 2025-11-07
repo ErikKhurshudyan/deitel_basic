@@ -1,0 +1,5 @@
+Exercise 3.09
+
+result:
+
+A program can use the string class without inserting a using declaration by referring to it with its full name, std::string.

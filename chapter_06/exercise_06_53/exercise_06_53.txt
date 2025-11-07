@@ -1,0 +1,68 @@
+1. float cube( float ); // function prototype
+double cube( float number ) // function definition
+{
+    return number * number * number;
+}
+
+result:
+The return type in the prototype is float, and in the definition it is double.
+We can either just choose one type or use different function names
+
+2. register auto int x = 7;
+
+result:
+auto and register are incompatible together - auto allows the compiler to choose a type, while register requires an explicit type.
+int x = 7; or auto x = 7;  
+
+3. int randomNumber = srand();
+
+result:
+srand() — does not return a random number. It initializes the random number generator.
+It returns void.
+srand(time(0));
+int randomNumber = rand();
+
+4. float y = 123.45678;
+int x;
+x = y;
+cout << static_cast < float > ( x ) << endl;
+
+result:
+Technically there are no errors, but:
+Converting float → int causes the decimal part to be truncated.
+x = y; will truncate 123.45678 to 123
+Then you convert 123 to 123.000000 again
+
+5. double square( double number )
+{
+    double number;
+    return number * number;
+}
+
+result:
+
+Inside the function, again declare a variable with the same name as the parameter - number. This shadows the parameter and causes a warning or error.
+double square( double number )
+{
+    return number * number;
+}
+
+6. int sum( int n )
+{
+    if ( n == 0 )
+        return 0;
+    else
+        return n + sum( n );
+}
+
+result:
+
+You call sum(n) again with the same n, which causes infinite recursion -> stack overflow.
+int sum( int n )
+{
+    if ( n == 0 )
+        return 0;
+    else
+        return n + sum( n - 1 );
+}
+

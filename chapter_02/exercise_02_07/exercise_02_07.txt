@@ -1,0 +1,6 @@
+Exercise 2.7
+
+The std::cin object is used to read data from the standard input stream. It is associated with the keyboard and is often used to receive data from the user.
+
+The std::cout object is used to send data to the standard output stream. It is associated with the screen and is often used to display messages or results.
+

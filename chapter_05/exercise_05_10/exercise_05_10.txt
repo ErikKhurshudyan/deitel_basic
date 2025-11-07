@@ -1,0 +1,2 @@
+The value 20! is greater than the maximum value of type int. When the maximum value of type int is reached, the program will start printing garbage numbers.In order for the program to continue printing real values, it is necessary to set the variable type to long long.
+

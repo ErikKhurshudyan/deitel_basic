@@ -1,0 +1,17 @@
+Exercise 1.10
+
+result:
+
+Objective - Clock is an object that exists physically and has certain properties and behaviors.
+
+Characteristics- Clock properties can include color, shape, size, material, and style of clock numbers.
+
+Lesson: A clock may belong to a lesson, such as digital or mechanical clocks with general characteristics.
+
+Heritage- An alarm clock inherits the properties of a conventional watch and adds a new alarm clock.
+
+Interface - The watch offers the user an interface: numbers, arrows, screens, and buttons.
+
+Hiding information - The watch hides the details of its internal mechanism and the user only uses it without knowing how it works inside.
+
+Data members and member-functions - Members of the clock data include time values (hours, minutes, seconds), and member-functions allow you to change or display the time, turn on or off the alarm.

@@ -1,0 +1,9 @@
+Exercise 2.9
+
+1 - std::cout << "Enter two numbers" << endl;
+
+2 - a = b * c;
+
+3 - //this program performs a payroll calculation
+
+4 - std::cin >> a >> b >> c;

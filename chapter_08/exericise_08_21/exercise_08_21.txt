@@ -1,0 +1,6 @@
+The user enters two lines (separated by a space or line break).
+
+The second line is added to the end of the first.
+
+The result - the first line with the second added to it - is displayed on the screen.
+

@@ -1,0 +1,44 @@
+a) When x = 5 and y = 8
+
+if (y == 8) {
+    if (x == 5)
+       std::cout << "@@@@@" << std::endl;
+    else
+        std::cout << "#####" << std::endl;
+}
+std::cout << "$$$$$" << std::endl;
+std::cout << "&&&&&" << std::endl;
+
+b)When x = 5 and y = 8
+
+if (y == 8)
+    if (x == 5) {
+       std::cout << "@@@@@" << std::endl;
+    }else {
+        std::cout << "#####" << std::endl;
+        std::cout << "$$$$$" << std::endl;
+        std::cout << "&&&&&" << std::endl;
+    }
+
+c)When x = 5 and y = 8
+
+if (y == 8)
+    if (x == 5) {
+       std::cout << "@@@@@" << std::endl;
+    }else {
+        std::cout << "#####" << std::endl;
+        std::cout << "$$$$$" << std::endl;
+    }
+std::cout << "&&&&&" << std::endl;
+    
+d)When x = 5 and y = 7
+
+if (y == 8) {
+    if (x == 5) 
+       std::cout << "@@@@@" << std::endl;
+}else {
+        std::cout << "#####" << std::endl;
+        std::cout << "$$$$$" << std::endl;    
+        std::cout << "&&&&&" << std::endl;
+}
+

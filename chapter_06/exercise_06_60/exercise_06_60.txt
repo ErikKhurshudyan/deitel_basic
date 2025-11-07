@@ -1,0 +1,61 @@
+a) template < class A >
+int sum( int numl, int num2, int num3 )
+{
+return numl + num2 + num3;
+}
+
+result:
+declare a template function, but do not use the template type A.
+The return value is always int, and all parameters are also int.
+int sum(int num1, int num2, int num3)
+{
+    return num1 + num2 + num3;
+}
+
+or
+
+template <class A>
+A sum(A num1, A num2, A num3)
+{
+    return num1 + num2 + num3;
+}
+
+b) void printResults( int x, int у )
+{
+cout « "The sum is " « x + у « ' \nf;
+return x + y;
+}
+
+result:
+void function must not return a value
+void printResults(int x, int y)
+{
+    cout << "The sum is " << x + y << '\n';
+}
+
+c) template < A >
+A product ( A numl, A num2, A num3 )
+{
+return numl * num2 * num3;
+}
+
+result:
+The template is written incorrectly: A needs to be wrapped in a class or typename.
+template <class A>
+A product(A num1, A num2, A num3)
+{
+    return num1 * num2 * num3;
+}
+
+d) double cube( int );
+int cube( int ) ;
+
+result:
+The cube function is declared twice with the same signature but different return types.
+This is a violation of one of the basic rules of C++: overloading by return type is not possible.
+template <typename T>
+T cube(T x)
+{
+    return x * x * x;
+}
+

@@ -1,0 +1,7 @@
+Expercise 1.15
+
+result:
+
+Machine-independent languages are more preferable because of their mobility, ease of use, and ease of maintenance, whereas languages   machine-dependent are necessary when high speed, optimization, or direct equipment management are important։
+
+Machine-dependent languages are convenient for tasks that require high performance, hardware control and the efficiency of resources, such as operating systems, the use of embedded systems.

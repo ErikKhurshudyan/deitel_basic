@@ -1,0 +1,2 @@
+The error in ++(x + y) is that you can not apply ++ to the result of an expression (its not a variable).
+The correct version of the operator cout << (x + y + 1);

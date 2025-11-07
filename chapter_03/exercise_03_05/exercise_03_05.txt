@@ -1,0 +1,7 @@
+Exercise 3.05
+
+result:
+
+A function prototype is the declaration of a function that specifies its name, return type and parameters without providing the implementation.
+
+A function definition is the full implementation of the function, including the body that contains the actual statements to be executed when the function is called.

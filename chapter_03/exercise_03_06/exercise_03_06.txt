@@ -1,0 +1,10 @@
+Exercise 3.06
+
+result:
+
+A default constructor is a constructor that takes no parameters or has default values for all its parameters.
+
+If a class has only an implicitly defined default constructor:
+
+1.Fundamental data members remain uninitialized (with indeterminate values).
+2.Class-type members are initialized using their own default constructors.

@@ -1,0 +1,4 @@
+a) False: comparing pointers can make sense, but order comparisons are only safe within the same object or array.
+
+b) False: array names behave similarly to pointers in some cases, but they are not fully interchangeable.
+

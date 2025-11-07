@@ -1,0 +1,7 @@
+a) std::rand() % 2 + 1;
+b) std::rand() % 100 + 1;
+c) std::rand() % 10;
+d) std::rand() % 113 + 1000;
+e) std::rand() % 3 - 1;
+f) std::rand() % 15 - 3;
+

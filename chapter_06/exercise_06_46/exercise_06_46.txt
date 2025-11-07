@@ -1,0 +1,2 @@
+The code causes a segmentation fault because it exceeds the available stack memory. This happens when the program uses too much stack space, such as through deep or infinite recursion or large local variable allocations, which leads to a stack overflow and eventually crashes the program.
+

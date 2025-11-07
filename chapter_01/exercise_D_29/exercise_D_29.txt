@@ -1,0 +1,13 @@
+Exercise 29
+
+779
+
+2 System
+779 = 1100001011
+
+one compliment
+0011110100
+
+Twos complement
+0011110101
+

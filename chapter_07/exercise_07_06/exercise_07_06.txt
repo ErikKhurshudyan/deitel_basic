@@ -1,0 +1,8 @@
+Exercise 7.6
+
+a) The names of the first four elements of the array p (int p[4];) are p[0], p[1], p[2], and p[3].
+b) Naming an array, specifying its type and indicating the number of elements in the array is called declaring the array.
+c) In a two-dimensional array, the first index (by convention) specifies the row number of the element, and the second specifies the column number of the element.
+d) An m by n array contains m rows, n columns, and m × n elements.
+e) The name of the element at row 3 and column 5 of the array is array_name[2][4] (where array_name is the name of a specific array).
+

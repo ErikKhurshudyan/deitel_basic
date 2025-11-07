@@ -1,0 +1,15 @@
+Exercise 2.14
+
+y = ax^3 + 7
+
+Correct:
+
+y = a * x * x * x + 7;
+y = (a * x) * x * x + 7;
+y = a * (x * x * x) + 7;
+
+Incorrect 
+
+y = a * x * x * (x + 7);
+y = (a * x) * x * (x + 7);
+y = a * x * (x * x + 7);

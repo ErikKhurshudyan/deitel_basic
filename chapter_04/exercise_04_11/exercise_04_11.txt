@@ -1,0 +1,76 @@
+Exercise 4.11
+
+
+
+
+a.///age not declared
+   if (age >= 65); ///should not be placed here ';'.
+      cout << "Age is greater than equal to 65" << endl;
+   else
+      cout << "Age is less than 65 << endl";///The " sign is in the wrong place here.It should be after 65.
+   
+   result:
+
+   int age = 0;
+   if (age >= 65)
+      cout << "Age is greater than equal to 65" << endl;
+   else
+      cout << "Age is less than 65" << endl; 
+
+b. ///age not declared
+   if (age >= 65)
+      cout << "Age is greater than equal to 65" << endl;
+   else; ///should not be placed here ';'. 
+      cout << "Age is less than 65 << endl"; ///The " sign is in the wrong place here.It should be after 65.
+
+   result:
+   int age = 0;
+   if (age >= 65)
+      cout << "Age is greater than equal to 65" << endl;
+   else
+      cout << "Age is less than 65" << endl; 
+
+c. int x = 1, total; ///total is not initialized.
+
+   while (x <= 10)
+   {
+     total += x;
+     x++;
+   }
+
+   result:
+
+   int x = 1;
+   int total = 0;
+
+   while (x <= 10)
+   {
+     total += x;
+     x++;
+   }
+   
+d.///total and x are declared and not initialized.
+  ///while is written in lowercase.
+  While (x <= 100)
+    total += x;
+    x++;
+  ///not set to block.
+  result:
+
+  int x = 1;
+  int total = 0;
+
+  while(x <= 100)
+  {
+    total += x;
+    x++;
+  }
+
+e.///y declared and not initialized.
+  while (y > 0)
+  {
+    cout << y << endl;
+    y++;
+  }
+  ///an endless cycle ensues.
+

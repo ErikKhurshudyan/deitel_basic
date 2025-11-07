@@ -1,0 +1,16 @@
+Input which arithmetic operation do you want: 
+1 - '+'
+2 - '-'
+3 - '*'
+4 - '/'
+5 - 'random operation'
+Input which Level do you want: 
+1 - 'single-digit'
+2 - 'double-digit'
+3 - 'three-digit'
+4 - 'four-digit'
+83 - 26 = Keep up the good work!
+33 * 35 = Very good!
+79 * 11 = Keep up the good work!
+60 / 89 = Nice Work!
+70 + 46 = Very good!

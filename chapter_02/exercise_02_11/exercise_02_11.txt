@@ -1,0 +1,7 @@
+Exercise 2.11
+
+What arithmetic operations are on the same level of precedence as multiplication? Division and modulus.
+
+When parentheses are nested, which set of parentheses is evaluated first in an arithmetic expression? The innermost set of parentheses.
+
+A location in the computer's memory that may contain different values at various times throughout the execution of a program is called a variable.

@@ -1,0 +1,2 @@
+The program implements the multiplication x * y through where y >= 1 with recursive addition.
+

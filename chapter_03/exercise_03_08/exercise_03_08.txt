@@ -1,0 +1,9 @@
+Exercise 3.08
+
+result:
+
+A header file is a file that contains declarations, such as function prototypes, macros, constants, and class definitions. Its purpose is to facilitate code reuse and organization.
+
+A source-code file is a file that contains the actual implementation of the program. It includes function and method definitions and can use header files.
+
+Header files help separate declarations from implementations, making modular programming easier, while source-code files contain the executable part of the program.

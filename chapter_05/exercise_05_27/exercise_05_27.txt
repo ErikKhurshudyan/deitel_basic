@@ -1,0 +1,3 @@
+The continue operator skips the remaining code in the loop body and immediately moves on to the next iteration.
+It can be replaced with an if condition.
+We wrap all the useful code after continue in an if, which is the opposite of the continue condition.

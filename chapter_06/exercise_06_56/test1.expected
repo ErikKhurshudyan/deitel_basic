@@ -1,0 +1,4 @@
+Result of tripleCallByValue is 15
+count = 5
+Result of tripleByReference is 15
+count = 15

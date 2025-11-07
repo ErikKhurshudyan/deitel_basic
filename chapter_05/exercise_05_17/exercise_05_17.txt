@@ -1,0 +1,10 @@
+a) is priting 1 - parentheses are not needed
+b) is priting 0 - parentheses are not needed
+c) is priting 1 - parentheses are not needed 
+d) is priting 0 - parentheses are not needed
+e) is priting 1 - parentheses are not needed
+f) is priting 0 - parentheses are not needed
+g) is priting 0 - parentheses are not needed
+h) is priting 1 - The inner parentheses are required because the precedence must be maintained j - m , and the outer parentheses are not needed.
+i) is priting 0 - The inner parentheses are necessary because we need to maintain the precedence of k > m , and the outer parentheses are not needed.
+

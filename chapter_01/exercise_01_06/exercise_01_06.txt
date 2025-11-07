@@ -1,0 +1,26 @@
+Exercise 1.16
+
+result:
+
+a. Which logical unit of the computer receives information from outside the computer for use by the computer? - INPUT UNIT
+
+b. The process of instructing the computer to solve specific problems is called PROGRAMMING OR CODING
+
+c. What type of computer language uses English-like abbreviations for machine-language instructions? - ASSEMBLY LANGUAGE.
+
+d. Which logical unit of the computer sends information that has already been processed by the computer to various devices so that the information may be used outside the computer ? - OUTPUT UNIT
+
+e. Which logical unit of the computer retains information? - MEMORY UNIT
+
+f. Which logical unit of the computer performs calculations? - Arithmetic Logic Unit
+
+g. Which logical unit of the computer makes logical decisions? - Control Unit 
+
+h. The level of computer language most convenient to the programmer for writing programs quickly and easily is high-level language.
+
+i. The only language that a computer directly understands is called that computer's MACHINE LANGUAGE.
+
+J. Which logical unit of the computer coordinates the activities of all the other logical units? - Control Unit
+
+
+

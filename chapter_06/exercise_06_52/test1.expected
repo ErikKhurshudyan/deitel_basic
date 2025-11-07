@@ -1,0 +1,39 @@
+ceil(5.4) is 6
+cos(5.4) is 0.634693
+exp(5.4) is 221.406
+fabs(5.4) is 5.4
+floor(5.4) is 5
+fmod(5.4, 2.0) is 1.4
+log(5.4) is 1.6864
+log10(5.4) is 0.732394
+pow(5.4, 4) is 850.306
+sin(5.4) is -0.772764
+sqrt(5.4) is 2.32379
+tan(5.4) is -1.21754
+
+ceil(2) is 2
+cos(2) is -0.416147
+exp(2) is 7.38906
+fabs(2) is 2
+floor(2) is 2
+fmod(2, 2.0) is 0
+log(2) is 0.693147
+log10(2) is 0.30103
+pow(2, 4) is 16
+sin(2) is 0.909297
+sqrt(2) is 1.41421
+tan(2) is -2.18504
+
+ceil(1) is 1
+cos(1) is 0.540302
+exp(1) is 2.71828
+fabs(1) is 1
+floor(1) is 1
+fmod(1, 2.0) is 1
+log(1) is 0
+log10(1) is 0
+pow(1, 4) is 1
+sin(1) is 0.841471
+sqrt(1) is 1
+tan(1) is 1.55741
+

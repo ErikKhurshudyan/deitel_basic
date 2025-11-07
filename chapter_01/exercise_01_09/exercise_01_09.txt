@@ -1,0 +1,11 @@
+Exercise 1.9
+
+result:
+
+a - It defines the principles of modularity, readability, and management structures that are also fundamental to object-oriented programming.
+
+b - Identifying objects, defining their properties and behaviors, forming relationships between objects, and programming them
+
+c - People send different messages - commands, inquiries, notifications, confirmations and daily conversations
+
+d - The car's radio offers clearly defined interfaces, such as buttons, sensor screens, and audio commands that allow the user to regulate the height of the sound, change waves, and regulate other regulations.

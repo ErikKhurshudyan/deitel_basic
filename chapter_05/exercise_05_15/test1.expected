@@ -1,0 +1,14 @@
+Welcome to the grade book for
+CS101 C++ Programming!
+
+Enter the letter grades.
+Enter the EOF character to end input.
+Average grade is 2.4
+
+
+Number of students who received each letter grade:
+A: 2
+B: 1
+C: 0
+D: 1
+F: 1

@@ -1,0 +1,12 @@
+Fibonacci number is 13
+Maximum fibonacci char index is 89
+Maximum fibonacci unsigned char index is 233
+Maximum fibonacci short index is 28657
+Maximum fibonacci unsigned short index is 46368
+Maximum fibonacci int index is 1836311903
+Maximum fibonacci unsigned int index is 2971215073
+Maximum fibonacci long index is 7540113804746346429
+Maximum fibonacci unsigned long index is 12200160415121876738
+Maximum fibonacci float index is 3.32825e+38
+Maximum fibonacci double index is 1.30699e+308
+Maximum fibonacci long double index is 9.28565e+4931

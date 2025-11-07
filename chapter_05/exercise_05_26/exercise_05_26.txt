@@ -1,0 +1,24 @@
+It prints 5 blocks, each of which consists of 3 lines of 4 asteriskis
+Each block is separated by a blank line
+
+****
+****
+****
+
+****
+****
+****
+
+****
+****
+****
+
+****
+****
+****
+
+****
+****
+****
+
+

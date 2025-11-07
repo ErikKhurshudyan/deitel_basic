@@ -1,0 +1,20 @@
+a) !(x < 5) && !(y >= 7)
+
+By De Morgan's law, we combine:
+ !((x < 5) || (y >= 7))
+
+b) !(a == b) || !(g != 5)
+
+By De Morgan's law, we combine:
+ !((a == b) && (g != 5))
+
+c) !((x <= 8) && (y > 4))
+
+By De Morgan's law, we divide:
+ !(x <= 8) || !(y > 4)
+
+d) !( (i > 4) || (j <= 6))
+
+By De Morgan's law, we divide:
+ !(i > 4) && !(j <= 6)
+

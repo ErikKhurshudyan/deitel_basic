@@ -1,0 +1,16 @@
+Exercise 7.7
+
+a) To reference a specific cell or element within an array, we specify the array name and the value of that element. False
+   An array element is referenced by index, not by value.
+
+b) Declaring an array reserves memory for it. True
+
+c) To specify that 100 memory locations should be reserved for an integer array p, the programmer writes the declaration p[ 100 ]; False 
+   This declaration is incomplete because it does not specify the type of the array. In C++, you must declare both the type and name of the array, along with the size.
+
+d) A C++ program that initializes a 15-element array to zero must contain at least one for statement. False
+   An array can be initialized to zero without using a loop:
+   
+e) A C++ program that sums the elements of a two-dimensional array must contain nested for loops. True
+   To loop through all the elements of a two-dimensional array, you need to use two nested loops one for rows and one for columns:
+

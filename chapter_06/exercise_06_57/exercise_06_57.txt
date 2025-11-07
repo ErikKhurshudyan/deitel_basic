@@ -1,0 +1,3 @@
+The unary operation of scope of action in C++ is the operator :: (double colon), and its purpose is access to members (variables, functions, types, etc.) in a specific scope (oblast of action).
+Operator :: used for access to global variables or functions, if there are local ones with the same name.
+

@@ -1,0 +1,8 @@
+1. The error is that x++ should be x-- because we want to decrement x by 1. Also, the word For should be lowercase for. for must be in ; .
+
+2.The error is that there is no break; statement at the end of each case, which would cause both to be executed if value % 2 == 0.
+
+3.The error is that x += 2 should be x -= 2, because x must be decremented from 19 to display the odd numbers.
+
+4.Error: The word While must be lowercase: while. Otherwise, it is a syntax error.
+

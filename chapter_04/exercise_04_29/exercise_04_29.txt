@@ -1,0 +1,1 @@
+Every time we multiply by two, the number reaches 2 to the 31st power. That is the maximum value of int. When we multiply it again, the sign bit is shifted by 1 and the number becomes the minimum value of int. The next time it becomes 0 and prints 0 every time.

@@ -1,0 +1,3 @@
+The program is executed using embedded recursion to read the input and print in reverse order. 
+The flaw is that the main() function should not be called at any point in the program, even for recursive purposes. This can lead to undefined behavior, even a stack overflow error.
+

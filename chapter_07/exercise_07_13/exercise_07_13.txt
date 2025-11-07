@@ -1,0 +1,17 @@
+Exercise 7.13
+
+a) int counts[10] = {0}; 
+
+b)  for (int i = 0; i < 15; ++i) {
+        bonus[i] += 1;
+    }
+
+c)  double monthlyTemperatures[12];
+    for (int i = 0; i < 12; ++i) {
+        std::cin >> monthlyTemperatures[i];
+    }
+
+d)  for (int i = 0; i < 5; ++i) {
+        std::cout << bestScores[i] << std::endl;
+    }
+

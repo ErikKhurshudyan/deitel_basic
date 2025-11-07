@@ -1,0 +1,38 @@
+a) Display the value of the seventh element of the character array f.
+
+   std::cout << f[6] << std::endl;
+
+b) Enter the value of element 4 of the one-dimensional floating-point array b.
+
+   std::cin >> b[4];
+
+c) Assign an initial value of 8 to each of the 5 elements of the one-dimensional integer array g.
+
+   for (int i = 0; i < 5; i++) {
+       g[i] = 8;
+   }
+
+d) Sum and print the sum of 100 elements of the floating point array g.
+
+    int sum = 0;
+    for (int i = 0; i < 100; i++) {
+        sum += g[i];
+    }
+    std::cout << "Sum = " << sum << std::endl;
+
+e) Copy array a to the first part of array b. Consider the arrays declared as double a[11], b[34];
+
+   for (int i = 0; i < 11; i++) {
+       b[i] = a[i];
+   }
+
+f) Determine and print the smallest and largest values contained in a 99-element floating-point array w.
+
+    int min = w[0];
+    int max = w[0];
+    for (int i = 1; i < 99; i++) {
+        if (w[i] < min) min = w[i];
+        if (w[i] > max) max = w[i];
+    }
+    std::cout << "Min = " << min << "\nMax = " << max << std::endl;
+

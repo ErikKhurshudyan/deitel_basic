@@ -1,0 +1,3 @@
+The program recursively calculates the sum of a 10-element array.
+Result is 55.
+
